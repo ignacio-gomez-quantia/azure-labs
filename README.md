@@ -36,6 +36,7 @@ Ficheros de datos en [DP-900/files](./DP-900/files/).
 - [Lab 8](./AI-901/Lab8.md)
 - [Lab 9](./AI-901/Lab9.md)
 - [Lab 10](./AI-901/Lab10.md)
+- [Lab 11](./AI-901/Lab11.md)
 - [Cuestionario](./AI-901/Cuestionario.md)
 
 ### Enunciados
